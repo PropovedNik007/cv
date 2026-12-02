@@ -23,25 +23,12 @@
 % \objective{Machine Learning Engineer}
 
 % \section{Professional Summary}
-% \noindent Visionary AI Engineer and CTO with expertise in building end-to-end intelligent systems that bridge physical and digital worlds. Specialized in deploying production-ready AI solutions across sustainable technology, autonomous transportation, and decentralized systems. Proven track record of translating complex business problems into scalable technical architectures using cutting-edge Machine Learning, Computer Vision, and LLMs.
-
-% ----- Education -----
-\section{Education}
-
-\experience{Master of Science}{Data Science}{2022}{2026}{
-    \noindent Technische Universität Wien, Austria
-}
-
-\experience{Bachelor of Science}{Information Technologies and
-Telecommunications}{2014}{2020}{
-    \noindent Bauman Moscow State Technical University \newline
-    Diploma thesis: ``3D printer failure detection system based on computer vision''
-}
+% \noindent Machine Learning Engineer working on computer vision and 3D geometry, building production software since 2017. At Flexam (Vienna) I build 3D segmentation and multi-axis toolpath software for industrial additive manufacturing (Python, Go, Rust). Previously: real-time railway obstacle detection (YOLOv5, OpenCV, sub-5\,ms latency); LSTM digital-twin modelling at TU Wien with industrial partners Siemens and ÖBB (+27\% prediction accuracy); co-founder and CTO of an ESG-analytics start-up (OCR + RAG). Co-author, IEEE IEEM 2024 · Dipl.-Ing. (MSc) Data Science, TU Wien · 1st place, AI Mission Hackathon 3 (2025).
 
 % ----- Work Experience -----
 \section{Work Experience}
 
-\experience{Flexam}{Software \& Machine Learning Engineer}{Feb 2026}{Present}{
+\experience{Flexam}{Machine Learning Engineer}{Jan 2026}{Present}{
     \achievement{Develop software for industrial multi-axis additive manufacturing in Vienna: the path from a 3D model to a robot-ready, multi-axis toolpath.}
     \achievement{Build the 3D segmentation pipeline (geometry and machine learning) that splits a mesh into printable regions, proposes cutting planes and build orientations, and smooths region boundaries.}
     \achievement{Develop the slicing engine in Go, with performance-critical parts in Rust: non-planar layers, multi-axis motion, and toolpath and G-code generation for industrial robot arms and multi-axis machines.}
@@ -49,17 +36,17 @@ Telecommunications}{2014}{2020}{
     \tech{Go, Rust, Python, TypeScript, React, three.js, FastAPI, trimesh, NumPy, PostgreSQL, Docker}
 }
 
-\experience{susteam}{CTO \& Data Scientist}{Jan 2023}{Feb 2025}{
+\experience{susteam}{Co-founder \& CTO}{Jan 2023}{Feb 2025}{
     \achievement{Architected and built automated ESG analytics platform from scratch, engineering multi-stage pipeline with OCR and RAG-augmented LLMs for greenwashing detection}
     \achievement{Developed a full-stack solution of scalable AWS microservices architecture with React frontend, increasing data processing throughput by 60\%}
     \achievement{Delivered market-ready product automating sustainability reporting for hospitality clients, providing explainable AI-driven insights}
     \tech{FastAPI, AWS, React, OCR, LangChain, BERT, Llama 3, RAG}
 }
 
-\experience{Technische Universität Wien}{Research Scientist — Rail4Future}{Feb 2024}{Jul 2024}{
-    \achievement{Optimized LSTM-based digital twin for rail infrastructure, improving prediction accuracy by 27\% and reducing training time by 40\% for Siemens and ÖBB}
-    \achievement{Implemented rigorous statistical validation frameworks establishing new standards for model robustness in production}
-    \achievement{Refactored and modularized codebase enabling faster experimentation cycles and reliable deployment}
+\experience{Technische Universität Wien}{Research Data Scientist — Rail4Future}{Feb 2024}{Jul 2024}{
+    \achievement{Refactored and optimized the LSTM modelling pipeline of the Rail4Future railway digital twin (industrial partners Siemens and ÖBB): +27\% prediction accuracy, $-$40\% training time}
+    \achievement{Implemented statistical validation to evaluate model robustness and make experiments easier to repeat}
+    \achievement{Modularized the research codebase for faster experimentation cycles}
     \tech{Python, TensorFlow, LSTM, Statistical Analysis, Digital Twins}
 }
 
@@ -70,7 +57,7 @@ Telecommunications}{2014}{2020}{
     \tech{Python, YOLOv5, OpenCV, NumPy}
 }
 
-\experience{Arterra Miniature}{Software Engineer \& 3D Maker}{Feb 2020}{Mar 2021}{
+\experience{Arterra Miniature}{Software Engineer \& 3D Maker}{Feb 2020}{Jan 2021}{
     \achievement{Created interactive 3D visualizations and prototypes, delivering end-to-end custom hardware and software solutions for clients.}
     \achievement{3D-printed parts, integrated microcontrollers, and designed automation for small-scale production devices and art installations.}
     \tech{Blender, Cura, Arduino, Python}
@@ -91,6 +78,19 @@ Telecommunications}{2014}{2020}{
     \tech{Python, Django, PHP, Yii2, React, JavaScript, HTML/SCSS, PostgreSQL}
 }
 
+
+% ----- Education -----
+\section{Education}
+
+\experience{Dipl.-Ing. (MSc)}{Data Science}{Feb 2022}{Jun 2026}{
+    \noindent Technische Universität Wien, Austria
+}
+
+\experience{Bachelor of Science}{Information Technologies and
+Telecommunications}{2014}{2020}{
+    \noindent Bauman Moscow State Technical University \newline
+    Diploma thesis: ``3D printer failure detection system based on computer vision''
+}
 
 % ----- Skills -----
 \section{Skills}
@@ -153,7 +153,7 @@ Telecommunications}{2014}{2020}{
 \section{Projects}
 
 \experience{AI-Powered Legal Analytics Platform}
-{LawSyncr}{Aug 2024}{Present}{
+{LawSyncr}{Aug 2024}{}{
     \achievement{
     Architected and developed an AI-powered legal research platform that transforms complex legal documents into actionable insights using Retrieval-Augmented Generation (RAG)
     }
@@ -246,7 +246,7 @@ Telecommunications}{2014}{2020}{
     Architected a robust agentic system with five custom MCP servers for SQL databases, Wikipedia, PDF retrieval, currency conversion, and a Python-powered calculator to ensure precise arithmetic and data handling.
     }
     \achievement{
-    Engineered a battle-tested Q\&A system, which not only retrieves answers, but provides the sources (links, pages, database)
+    Every answer carries its source (link, page or database table)
     }
     \tech{Claude Sonnet, Python, Model Context Protocol (MCP), SQL, FastMCP, Ragie, Wikipedia API}
 }

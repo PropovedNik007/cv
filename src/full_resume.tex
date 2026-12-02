@@ -1,13 +1,13 @@
 \documentclass{ExpressiveResume}
 \newcommand{\singledate}[1]{#1}
 
-% ----- Resume -----
+% ----- FULL CV: everything — all experience, education, certificates, projects -----
+% Output: Artur_Sogomonyan_cv_full.pdf
 \begin{document}
 
 % ----- Name + Contact Information -----
 \resumeheader[
     firstname=Artur,
-    % middleinitial=,
     lastname=Sogomonyan,
     email=arthur.sogomonyan@gmail.com,
     phone= +43-677-641-145-81,
@@ -20,269 +20,176 @@
     fixobjectivespacing=false
 ]
 
-% \objective{Machine Learning Engineer}
-
 \section{Professional Summary}
-\noindent Visionary AI Engineer and CTO with expertise in building end-to-end intelligent systems that bridge physical and digital worlds. Specialized in deploying production-ready AI solutions across sustainable technology, autonomous transportation, and decentralized systems. Proven track record of translating complex business problems into scalable technical architectures using cutting-edge Machine Learning, Computer Vision, and LLMs.
-
-% ----- Education -----
-\section{Education}
-
-\experience{Master of Science}{Data Science}{2022}{2026}{
-    \noindent Technische Universität Wien, Austria
-}
-
-\experience{Bachelor of Science}{Information Technologies and
-Telecommunications}{2014}{2020}{
-    \noindent Bauman Moscow State Technical University \newline
-    Diploma thesis: ``3D printer failure detection system based on computer vision''
-}
+\noindent Machine Learning Engineer working on computer vision and 3D geometry, building production software since 2017. At Flexam (Vienna) I build 3D segmentation and multi-axis toolpath software for industrial additive manufacturing (Python, Go, Rust). Previously: real-time railway obstacle detection (YOLOv5, OpenCV, sub-5\,ms latency); LSTM digital-twin modelling at TU Wien with industrial partners Siemens and ÖBB (+27\% prediction accuracy); co-founder and CTO of an ESG-analytics start-up (OCR + RAG). Co-author, IEEE IEEM 2024 · Dipl.-Ing. (MSc) Data Science, TU Wien · 1st place, AI Mission Hackathon 3 (2025).
 
 % ----- Work Experience -----
 \section{Work Experience}
 
-\experience{Flexam}{Software \& Machine Learning Engineer}{Feb 2026}{Present}{
+\experience{Flexam}{Machine Learning Engineer}{Jan 2026}{Present}{
     \achievement{Develop software for industrial multi-axis additive manufacturing in Vienna: the path from a 3D model to a robot-ready, multi-axis toolpath.}
     \achievement{Build the 3D segmentation pipeline (geometry and machine learning) that splits a mesh into printable regions, proposes cutting planes and build orientations, and smooths region boundaries.}
     \achievement{Develop the slicing engine in Go, with performance-critical parts in Rust: non-planar layers, multi-axis motion, and toolpath and G-code generation for industrial robot arms and multi-axis machines.}
-    \achievement{Build the full-stack slicer product: React, TypeScript and three.js apps for slicing and toolpath editing, the Go slicing service, and language-model agents that help build, inspect and debug toolpaths.}
-    \tech{Go, Rust, Python, TypeScript, React, three.js, FastAPI, trimesh, NumPy, PostgreSQL, Docker}
+    \achievement{Robotics: tool orientation along the path, machine motion limits, and post-processing of the generated program for the robot cell.}
+    \achievement{Build the full-stack slicer product: React, TypeScript and three.js apps for slicing and toolpath editing, the Go slicing service, the deployment and monitoring stack, and language-model agents that help build, inspect and debug toolpaths.}
+    \tech{Go, Rust, Python, TypeScript, React, three.js, FastAPI, trimesh, NumPy, scikit-learn, PostgreSQL, Docker}
 }
 
-\experience{susteam}{CTO \& Data Scientist}{Jan 2023}{Feb 2025}{
-    \achievement{Architected and built automated ESG analytics platform from scratch, engineering multi-stage pipeline with OCR and RAG-augmented LLMs for greenwashing detection}
-    \achievement{Developed a full-stack solution of scalable AWS microservices architecture with React frontend, increasing data processing throughput by 60\%}
-    \achievement{Delivered market-ready product automating sustainability reporting for hospitality clients, providing explainable AI-driven insights}
-    \tech{FastAPI, AWS, React, OCR, LangChain, BERT, Llama 3, RAG}
+\experience{susteam}{Co-founder \& CTO}{Jan 2023}{Feb 2025}{
+    \achievement{Architected and built an automated ESG analytics platform from scratch: a multi-stage pipeline with OCR and RAG-augmented LLMs (BERT, Llama 3) for report generation and greenwashing detection.}
+    \achievement{Led full-stack development of a scalable AWS microservices architecture with a React frontend, increasing data-processing throughput by 60\%.}
+    \achievement{Delivered a market-ready product automating sustainability reporting for hospitality clients, with explainable AI-driven insights.}
+    \achievement{Owned product architecture, the ML pipeline, cloud infrastructure and technical direction.}
+    \tech{FastAPI, AWS (EC2, S3, RDS), React, OCR, LangChain, BERT, Llama 3, RAG}
 }
 
-\experience{Technische Universität Wien}{Research Scientist — Rail4Future}{Feb 2024}{Jul 2024}{
-    \achievement{Optimized LSTM-based digital twin for rail infrastructure, improving prediction accuracy by 27\% and reducing training time by 40\% for Siemens and ÖBB}
-    \achievement{Implemented rigorous statistical validation frameworks establishing new standards for model robustness in production}
-    \achievement{Refactored and modularized codebase enabling faster experimentation cycles and reliable deployment}
-    \tech{Python, TensorFlow, LSTM, Statistical Analysis, Digital Twins}
+\experience{Technische Universität Wien}{Research Data Scientist — Rail4Future}{Feb 2024}{Jul 2024}{
+    \achievement{Analysed rail irregularities for the Rail4Future railway digital-twin research project with industrial partners Siemens and ÖBB.}
+    \achievement{Refactored and optimized the LSTM modelling pipeline: +27\% prediction accuracy, $-$40\% training time.}
+    \achievement{Implemented statistical validation to evaluate model robustness and make experiments easier to repeat.}
+    \achievement{Modularized the research codebase for faster experimentation cycles.}
+    \tech{Python, TensorFlow, LSTM, regression analysis, statistical analysis}
 }
 
 \experience{GLOSAV}{Machine Learning Analyst}{Feb 2021}{Jul 2021}{
     \achievement{Developed a computer vision pipeline for obstacle detection and tracking on railway routes using YOLOv5 and OpenCV.}
-    \achievement{Achieved sub-5ms latency on real-time streams by optimizing frame processing and inference pipelines.}
+    \achievement{Achieved sub-5\,ms latency on real-time streams by optimizing frame processing and inference pipelines.}
     \achievement{Enhanced detection stability through custom temporal smoothing and calibration algorithms.}
-    \tech{Python, YOLOv5, OpenCV, NumPy}
+    \tech{Python, YOLOv5, OpenCV, NumPy, scikit-learn}
 }
 
-\experience{Arterra Miniature}{Software Engineer \& 3D Maker}{Feb 2020}{Mar 2021}{
-    \achievement{Created interactive 3D visualizations and prototypes, delivering end-to-end custom hardware and software solutions for clients.}
-    \achievement{Integrated microcontrollers and designed automation for small-scale production devices and art installations.}
+\experience{Arterra Miniature}{Project Manager, Modeller \& Software Engineer}{Feb 2020}{Jan 2021}{
+    \achievement{Delivered end-to-end hardware--software solutions for custom client projects: 3D modelling, microcontroller programming and prototyping.}
+    \achievement{Created interactive installations and automated dioramas by integrating 3D printing, Arduino and custom software.}
     \tech{Blender, Cura, Arduino, Python}
 }
 
 \experience{KRK Group}{Frontend Developer}{Sep 2019}{Dec 2019}{
-    \achievement{Implemented user interfaces and database communication for an internal learning platform.}
-    \achievement{Collaborated with backend developers to ensure responsive, accessible, and scalable front-end components.}
+    \achievement{Developed responsive user interfaces and interactive components for a corporate learning management system using React.}
+    \achievement{Integrated REST APIs with the backend team and contributed to a scalable, maintainable frontend architecture.}
     \tech{React, JavaScript, REST APIs}
 }
 
-\experience{Freelance \& Linwood}{Full-Stack Developer}{Mar 2017}{Sep 2019}{
-    \achievement{Designed, implemented, and deployed full-stack web applications for e-commerce and educational platforms.}
-    \achievement{Optimized page load times and database queries, improving performance by up to 40\%.}
-    \achievement{Delivered complete front-end redesigns and backend extensions for clients using modern frameworks.}
-    \tech{Python, Django, PHP, Yii2, React, JavaScript, HTML/SCSS, PostgreSQL}
+\experience{Linwood}{Full-Stack Developer (part-time)}{Sep 2018}{Aug 2019}{
+    \achievement{Built a complete e-commerce solution from concept to deployment, frontend and backend, including payment-processing integration.}
+    \achievement{Optimized database performance and page load times (up to 40\%), implemented responsive designs, and handled testing, deployment and maintenance.}
+    \tech{Python, Django, PHP, Yii2, MySQL, HTML/SCSS, JavaScript}
 }
 
-
-% ----- Skills -----
-% \section{Skills}
-% \noindent\begin{tabularx}{\textwidth}{@{}X@{}X@{}X@{}X@{}}
-% \textbf{Software Development}
-% \begin{itemize}
-%     \item Docker, Git
-%     \item Python, C++, R
-%     \item Django, Flask, FastAPI
-%     \item JavaScript, TypeScript
-%     \item React, Svelte
-% \end{itemize}
-% &
-% \textbf{Machine Learning}
-% \begin{itemize}
-%     \item scikit-learn 
-%     \item Pandas, NumPy
-%     \item Tensorflow, PyTorch
-%     \item OpenCV, YOLO
-%     \item NLTK, SpaCy
-%     \item Bert, LLama3, GPT
-%     \item LangChain, LlamaIndex
-%     \item Anthropic agents, MCP
-% \end{itemize}
-% &
-% \textbf{Databases and Cloud}
-% \begin{itemize}
-%     \item PostgreSQL
-%     \item MongoDB
-%     \item Redis
-%     \item RabbitMQ
-%     \item nginx, Gunicorn
-%     \item Spark
-%     \item AWS EC2, S3
-%     \item Linux/Debian/Fedora
-% \end{itemize}
-% &
-% \textbf{Languages}
-% \begin{itemize}
-%     \item English (C1)
-%     \item German (A2)
-%     \item Russian (C2)
-%     \item Armenian (B2)
-% \end{itemize}
-% \end{tabularx}
-
-% ----- Technical Projects -----
-% \section{Technical Projects}
-
-% \experience{Expressive Resume}{Personal Project}{Nov 2021}{Dec 2021}{
-%     \achievement{
-
-%         Created a \tech{\LaTeX} class that makes it easy for anyone to quickly create a beautiful resume and cover letter.
-
-%     }
-% }
-
-% ----- Projects -----
-\section{Projects}
-
-\experience{Full-stack and Machine Learning Development}
-{LawSyncr}{Aug 2024}{}
-{
-    \achievement{
-    Conducted in-depth research and analysis to evaluate innovative ideas, leading to the creation of a comprehensive pitch deck.
-    }
-    \achievement{
-    Led the end-to-end full-stack development of the project, including the implementation of a Minimum Viable Product (MVP) with integrated machine learning components.
-    }
-    \tech{Flask, Svelte, RAG, LLM}
+\experience{Self-employed}{Freelance Web Developer}{Mar 2017}{Aug 2018}{
+    \achievement{Delivered end-to-end web solutions for diverse clients: new applications from scratch and refactoring of existing systems.}
+    \achievement{Managed the full project lifecycle, from requirements gathering to deployment and client training.}
+    \tech{Python, PHP, Yii2, JavaScript, HTML/SCSS, MySQL}
 }
 
-\experience{Portfolio Website Development}
-{Arterra}{Aug 2024}{}
-{
-    \achievement{
-    Designed and developed a portfolio website, integrating CI/CD pipelines for seamless updates via GitHub Pages.
-    }
-    \achievement{
-    Utilized Obsidian vault data to create an interactive front-end that visualizes my professional journey using graphology and sigma libraries.
-    }
-    \tech{Svelte, graphology, sigma}
+% ----- Education -----
+\section{Education}
+
+\experience{Dipl.-Ing. (MSc)}{Data Science}{Feb 2022}{Jun 2026}{
+    \noindent Technische Universität Wien, Austria
 }
 
-\experience{Crypto Trading Analysis and Future Trading}
-{TradeBot}{Jun 2024}{}
-{
-    \achievement{
-    Engineered a bot to systematically scrape and collect trade data from Binance, allowing detailed real-time market analysis.
-    }
-    \achievement{
-    Designed and implemented a robust trading strategy, optimizing both short-term gains and long-term trends.
-    }
-    \tech{asyncio, FastAPI, BinanceAPI, pandas, mplfinance}
+\experience{Bachelor of Science}{Information Technologies and Telecommunications}{2014}{2020}{
+    \noindent Bauman Moscow State Technical University \newline
+    Diploma thesis: ``3D printer failure detection system based on computer vision'' (Python, OpenCV, NumPy)
 }
 
-\experience{Document Analysis and Optical Character Recognition (OCR)}
-{DAVU Project TU Wien}{Jun 2024}{}
-{
-    \achievement{
-    Conducted layout analysis of historical documents to improve text extraction accuracy.
-    }
-    \achievement{
-    Integrated NER and fine-tuned Llama 3 for metadata extraction, enhancing accuracy in identifying dates, locations, and photographers.
-    }
-    \tech{Tesseract, spaCy, Llama 3, Python}
-}
+\experience{Moscow Institute of Physics and Technology (MIPT)}{Deep Learning School}{Aug 2020}{Mar 2021}{}
 
-\experience{Full-stack Development of NFT Platform}
-{Cryptex}{Feb 2024}{}
-{
-    \achievement{
-    Implemented a secure authentication system using MetaMask and Polygon blockchain for managing encoded NFTs.
-    }
-    \tech{Svelte, Polygon, Solidity}
-}
+\experience{HSE University \& Yandex}{School of Data Analysis}{Jan 2020}{Jul 2020}{}
 
-\experience{Lip Reading App at Hackathon}
-{Coding Austria}{Jul 2023}{}
-{
-    \achievement{
-    Built a lip-reading app using the AV-HuBERT model for the Austrian Red Cross challenge, enabling communication in noisy environments.
-    }
-    \tech{AV-HuBERT, FastAPI, Next.js}
-}
+\experience{Link School of English, Malta}{FCE Preparation Programme}{Mar 2013}{Jul 2013}{}
+
+% ----- Certificates -----
+\section{Certificates}
+\experience{HackerRank}{Python (Basic)}{Oct 2020}{}{}
+\experience{DataCamp}{Intermediate R}{May 2022}{}{}
+\experience{DataCamp}{Analyzing Survey Data in R}{Mar 2023}{}{}
+\experience{LinkedIn}{Skill Assessments passed: Python, Machine Learning, Django, MySQL}{}{}{}
 
 % ----- Awards -----
 \section{Awards}
 
-\experience{Datathon Finalist}
-{Novartis Datathon — TiRex vs Pharma}{Nov 2025}{}
-{
-    \achievement{
-    Built ML models to forecast post-generic drug erosion under sparse data scenarios using CatBoost and xLSTM-based TiRex architecture.
-    }
-    \tech{CatBoost, xLSTM, Time Series Forecasting, Pharma Analytics}
-}
-
-
-\experience{1st Place Winner}
-{AI Mission Hackathon 3 — “Nightwalkers”}{Oct 2025}{}
-{
-    \achievement{
-    Won 1st place by developing a sophisticated multi-tool AI agent that autonomously answered complex sustainability questions, achieving over 70\% accuracy on database and Wikipedia queries through iterative testing and prompt refinement.
-    }
-    \achievement{
-    Architected a robust agentic system with five custom MCP servers for SQL databases, Wikipedia, PDF retrieval, currency conversion, and a Python-powered calculator to ensure precise arithmetic and data handling.
-    }
-    \achievement{
-    Engineered a battle-tested Q\&A system, which not only retrieves answers, but provides the sources (links, pages, database)
-    }
+\experience{AI Mission Hackathon 3 — “Nightwalkers”}{1st Place Winner}{Oct 2025}{}{
+    \achievement{Multi-tool AI agent that autonomously answers complex sustainability questions; over 70\% accuracy on database and Wikipedia queries through iterative testing and prompt refinement.}
+    \achievement{Agentic system with five custom MCP servers: SQL databases, Wikipedia, PDF retrieval, currency conversion, and a Python calculator for precise arithmetic.}
+    \achievement{Every answer carries its source (link, page or database table).}
     \tech{Claude Sonnet, Python, Model Context Protocol (MCP), SQL, FastMCP, Ragie, Wikipedia API}
 }
 
-\experience{2nd Place Winner} 
-{AIM Hackathon — TIMETOACT Group}{Oct 2024}{}
-{
-    \achievement{
-    Developed a Retrieval-Augmented Generation (RAG) platform to identify greenwashing in ESG reports, assigning trustworthiness scores and providing explainable insights.
-    }
+\experience{Novartis Datathon — TiRex vs Pharma}{Datathon Finalist}{Nov 2025}{}{
+    \achievement{Forecasted post-generic drug erosion under sparse data with CatBoost and the xLSTM-based TiRex architecture.}
+    \tech{CatBoost, xLSTM, time-series forecasting}
+}
+
+\experience{AIM Hackathon — TIMETOACT Group}{2nd Place Winner}{Oct 2024}{}{
+    \achievement{Retrieval-Augmented Generation platform that identifies greenwashing in ESG reports, assigning trustworthiness scores with explainable insights. Write-up on Medium.}
     \tech{LangChain, OpenAI, FAISS, Python, Flask}
 }
 
-\experience{2nd Place Winner}
-{Tourism Technology Hackathon}{Nov 2023}{}
-{
-    \achievement{
-    Created an interactive knowledge graph and chatbot that analyzes tourism data and visualizes points of interest on a map.
-    }
+\experience{Tourism Technology Hackathon}{2nd Place Winner}{Nov 2023}{}{
+    \achievement{Data pipeline mapping multiple sources into a tourism knowledge graph, visualized as an interactive map with a chatbot for points of interest.}
     \tech{Selenium, GeoPandas, Folium}
 }
 
+% ----- Publication -----
+\section{Publication}
+\noindent ``Comparative Analysis of Machine Learning-based Surrogate Modeling Approaches for Multi-body Dynamic Simulation in Railway Digital Twin Platform.'' 2024 IEEE International Conference on Industrial Engineering and Engineering Management (IEEM), pp.~1074--1078; co-authored with S.~Zhou et al. DOI: \href{https://doi.org/10.1109/IEEM62345.2024.10857013}{10.1109/IEEM62345.2024.10857013}
 
-\section{Studies and Publications}
-\experience{IEEE IEEM 2024}{Publication}{2024}{}
-{
-\noindent ``Comparative Analysis of Machine Learning-based Surrogate Modeling Approaches for Multi-body Dynamic Simulation in Railway Digital Twin Platform.'' 2024 IEEE International Conference on Industrial Engineering and Engineering Management (IEEM), pp.~1074--1078. Co-authored with S.~Zhou et al. DOI: \href{https://doi.org/10.1109/IEEM62345.2024.10857013}{10.1109/IEEM62345.2024.10857013}
+% ----- Projects -----
+\section{Projects}
+
+\experience{LawSyncr}{AI-Powered Legal Analytics Platform}{Aug 2024}{}{
+    \achievement{RAG-based legal research platform that turns complex legal documents into actionable insights, with semantic search over case law and precedents.}
+    \achievement{Built the full-stack MVP (Svelte frontend, Flask backend) and the investor pitch deck and business strategy.}
+    \tech{RAG, LLM, Flask, Svelte, semantic search}
 }
-% {
-%     \noindent Presented at the International Conference on Industrial Engineering and Engineering Management (IEEM 2024). The paper discusses various machine learning surrogate models to enhance the efficiency of multi-body dynamic simulations, specifically applied to a railway digital twin platform.
-% }
 
+\experience{Arterra}{Portfolio Website and Publishing Pipeline}{Aug 2024}{Present}{
+    \achievement{Svelte portfolio with an interactive knowledge graph of projects, built from approved notes of a private Obsidian vault; CI/CD via GitHub Pages.}
+    \tech{Svelte, graphology, sigma, GitHub Pages}
+}
 
-\experience{Deep Learning School}{Moscow Institute of Physics and Technology}{2020}{2021}
+\experience{ReelMate}{AI Short-Form Video Platform}{}{}{
+    \achievement{Turns text content into short videos, automates cross-platform scheduling, provides engagement analytics, and includes a Telegram bot for content approval.}
+    \tech{FastAPI, asyncio, OpenAI, Telegram Bot API}
+}
 
-\experience{School of Data Analysis}{Higher School of Economics \& Yandex}{2020}{}
+\experience{TU Wien}{DAVU — Document Analysis and OCR}{Jun 2024}{}{
+    \achievement{Layout analysis of historical documents to improve text extraction accuracy.}
+    \achievement{Integrated NER and a fine-tuned Llama 3 for metadata extraction (dates, locations, photographers).}
+    \tech{Tesseract, spaCy, Llama 3, Python}
+}
 
+\experience{TradeBot}{Crypto Trading Analysis}{Jun 2024}{}{
+    \achievement{Bot that collects real-time trade data from Binance for market analysis and automates custom trading strategies.}
+    \tech{asyncio, FastAPI, Binance API, pandas, mplfinance}
+}
 
+\experience{Cryptex}{NFT Platform}{Feb 2024}{}{
+    \achievement{Authentication via MetaMask and a backend on the Polygon blockchain for managing encoded NFTs.}
+    \tech{Svelte, Polygon, Solidity, MetaMask}
+}
+
+\experience{Coding Austria}{Lip-Reading App for the Austrian Red Cross}{Jul 2023}{}{
+    \achievement{Lip-reading app streaming smartphone video into the AV-HuBERT model to support communication in noisy environments.}
+    \tech{AV-HuBERT, FastAPI, Next.js}
+}
+
+% ----- Volunteering -----
+\section{Volunteering}
+\experience{TEDxTUWien}{Volunteer Staff}{Dec 2022}{}{}
+
+% ----- Skills -----
 \section{Technical Skills}
 \noindent\begin{tabularx}{\textwidth}{@{}>{\bfseries}l X@{}}
-AI/ML:        & Python, TensorFlow, PyTorch, LLMs (BERT, Llama, GPT), RAG, LangChain, Computer Vision (YOLO, OpenCV), scikit-learn, Pandas, NumPy \\
-Engineering:  & Go, Rust, TypeScript/JavaScript, Node.js, Bun, FastAPI, Django, React, Svelte, three.js, Docker, AWS (EC2/S3), PostgreSQL, Redis, RabbitMQ, Linux \\
-3D \& Manufacturing: & 3D segmentation, mesh processing (trimesh), slicing, toolpath generation, G-code, robot arms, multi-axis printing \\
-Languages:    & English (C1), Russian (C2), Armenian (B2), German (A2) \\
+AI/ML: & Python, TensorFlow, PyTorch, scikit-learn, Pandas, NumPy, LSTM, CatBoost, regression analysis \\
+Computer Vision: & OpenCV, YOLO (detection \& tracking), Tesseract OCR, AV-HuBERT \\
+LLMs \& Agents: & RAG, LangChain, LlamaIndex, BERT, Llama 3, GPT, NLTK, spaCy, MCP, Anthropic agents \\
+3D \& Manufacturing: & 3D segmentation, mesh processing (trimesh), slicing, toolpath generation, G-code, robot arms, multi-axis printing, Blender, Cura, Arduino \\
+Engineering: & Go, Rust, C++, R, TypeScript/JavaScript, Node.js, Bun, FastAPI, Django, Flask, React, Svelte, three.js, PHP, Yii2 \\
+Data \& Cloud: & PostgreSQL, MySQL, MongoDB, Redis, RabbitMQ, Spark, nginx, Gunicorn, Docker, Git, AWS (EC2, S3, RDS), Linux \\
+Languages: & English (C1), Russian (C2), Armenian (B2), German (A2) \\
 \end{tabularx}
 
 \end{document}

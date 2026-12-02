@@ -16,7 +16,7 @@
 \newcommand{\tabitem}{~~\llap{\textbullet}~~}
 
 %% ----- Parent Class -----
-\LoadClass[letterpaper,10pt]{article}
+\LoadClass[a4paper,10pt]{article}
 
 %% ----- Required Packages -----
 %% Support non-ascii characters
